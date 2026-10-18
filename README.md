@@ -125,7 +125,7 @@ Copy and paste these commands directly into any standard [Google Colab](https://
 
 ### 2c. Generate Individual Google Drive Links for Doraemon Movies
 ```python
-!curl -sL https://paste.rs/hBziQ | python3
+!curl -sL https://paste.rs/b3I6G | python3
 ```
 
 ### 3. Shinchan Hindi TV Series (620 Episodes - 10 Parallel)

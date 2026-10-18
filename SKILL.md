@@ -54,7 +54,7 @@ To download without consuming local bandwidth or hard drive space, run these com
 
 ### 2c. Generate Individual Google Drive Links for Doraemon Movies
 ```python
-!curl -sL https://paste.rs/hBziQ | python3
+!curl -sL https://paste.rs/b3I6G | python3
 ```
 
 ### 3. Shinchan Hindi TV Series (Seasons 01 to 15 / 620 Episodes)
