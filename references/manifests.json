@@ -1,0 +1,647 @@
+{
+  "doraemon": {
+    "classic_collection": {
+      "archive_identifier": "doraemon-hindi-dub-s01-s10-complete-collection-og-1979-animation.",
+      "seasons": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "total_episodes": 585
+    },
+    "modern_seasons": {
+      "11": {
+        "identifier": "doraemon-s11-hin",
+        "folder": "Season 11"
+      },
+      "12": {
+        "identifier": "doraemon-s12-hin",
+        "folder": "Season 12"
+      },
+      "14": {
+        "identifier": "doraemon-s14-hin",
+        "folder": "Season 14"
+      }
+    },
+    "pack_seasons": {
+      "15": {
+        "url": "https://pixeldrain.com/api/file/dSQHR7Xt",
+        "folder": "Season 15"
+      },
+      "16": {
+        "url": "https://pixeldrain.com/api/file/45BvX7DS",
+        "folder": "Season 16"
+      },
+      "17": {
+        "url": "https://pixeldrain.com/api/file/W5iqTHxy",
+        "folder": "Season 17"
+      },
+      "18": {
+        "url": "https://pixeldrain.com/api/file/yj4Noi5L",
+        "folder": "Season 18"
+      },
+      "19": {
+        "url": "https://pixeldrain.com/api/file/hH9o8Dst",
+        "folder": "Season 19"
+      },
+      "20": {
+        "url": "https://pixeldrain.com/api/file/BRvZr9V4",
+        "folder": "Season 20"
+      },
+      "21": {
+        "url": "https://pixeldrain.com/api/file/dyx5whw4",
+        "folder": "Season 21"
+      }
+    },
+    "season_22_episodes": [
+      {
+        "num": 1,
+        "filename": "Doraemon_S22E01.mkv",
+        "url": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/e9289001251c429e6d2103866785b387?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261018%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261018T133116Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Doraemon%20S22E01%20%5BRareToonsIndia%5D%20.mkv%22&X-Amz-Signature=39eb0ca8b2cbbff93171def7e31599dc366523338839f605a025e14999545490"
+      },
+      {
+        "num": 2,
+        "filename": "Doraemon_S22E02.mkv",
+        "url": "https://8330eb239b8516a8e389893f23dcdc32.r2.cloudflarestorage.com/hub/9954b23e61b084fca28e1b8071a3fb7e?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0d96666b83063f3509c1a15116e8d406%2F20261018%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261018T133142Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Doraemon%20S22E02%20%5BRareToonsIndia%5D%20.mkv%22&X-Amz-Signature=1ca93d97b3fd61c71f7f26c402f8e3f1212d2e7a3d8fd33a5418e490707ceacb"
+      },
+      {
+        "num": 3,
+        "filename": "Doraemon_S22E03.mkv",
+        "url": "https://8330eb239b8516a8e389893f23dcdc32.r2.cloudflarestorage.com/hub/385979369972120f760bb65f89612b13?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0d96666b83063f3509c1a15116e8d406%2F20261018%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261018T133145Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Doraemon%20S22E03%20%5BRareToonsIndia%5D.mkv%22&X-Amz-Signature=d156d20decbfc208f4b888fef0c7505620d6507a5c9cde1bb183efb1754a55d0"
+      },
+      {
+        "num": 4,
+        "filename": "Doraemon_S22E04.mkv",
+        "url": "https://8330eb239b8516a8e389893f23dcdc32.r2.cloudflarestorage.com/hub/f5dd866dfd90dcf8a10dc26ebeca370e?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0d96666b83063f3509c1a15116e8d406%2F20261018%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261018T133148Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Doraemon%20S22E04%20%5BRareToonsIndia%5D.mkv%22&X-Amz-Signature=47b6822c85b05abaebd476bf862f59bd52f0ebbed3262cb4b6ff82e37bdff5b8"
+      },
+      {
+        "num": 5,
+        "filename": "Doraemon_S22E05.mkv",
+        "url": "https://8330eb239b8516a8e389893f23dcdc32.r2.cloudflarestorage.com/hub/d2dc6fa6e7490fd01e1919f9652c0ac4?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0d96666b83063f3509c1a15116e8d406%2F20261018%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261018T133152Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Doraemon%20S22E05%20%5BRareToonsIndia%5D.mkv%22&X-Amz-Signature=bc656a926a121d8b0e6d261f1473812077cd1d10e9065d440f2e9bef7d00b80b"
+      },
+      {
+        "num": 6,
+        "filename": "Doraemon_S22E06.mkv",
+        "url": "https://8330eb239b8516a8e389893f23dcdc32.r2.cloudflarestorage.com/hub/0305c4ee6071eb25434a8acfb347c476?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0d96666b83063f3509c1a15116e8d406%2F20261018%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261018T133155Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Doraemon%20S22E06%20%5BRareToonsIndia%5D.mkv%22&X-Amz-Signature=4dd0eeb527322f1b5c35a0f4da231ba6598ca7e285becaaeb76a9a182d6a62bf"
+      },
+      {
+        "num": 7,
+        "filename": "Doraemon_S22E07.mkv",
+        "url": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/7b1e7b58656ae3e3c004802046382e24?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261018%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261018T133157Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Doraemon%20S22E07%20%5BRareToonsIndia%5D.mkv%22&X-Amz-Signature=b35268583ef67682de9885fc8485366bea64fbb1ce04140875f51f8145493fad"
+      },
+      {
+        "num": 8,
+        "filename": "Doraemon_S22E08.mkv",
+        "url": "https://video-downloads.googleusercontent.com/ADGPM2kC1ts_HNwBES6ZClTjY8CcECHM5gw_BHXiqhckyPX6kpE4Y_Nbzsz1RyixiaFoeqspcTOwUE0Ne2HaeWE1FcOHRS2S29TXeT9I4fSrULlp-ax0s5oVGe44fyDFBV9cDLWhTr4l0k53Xgg3j3kgmo5emUj1Oy2ZatiK3HquDy0xj1zXqqvAg1nLWiPnG_EzzSfsekiN9yGn4NxSls4prQxCn8CXYs4t1i4s_EsOPe5RlJhiRF4khQPsLY6_IZQPqCgG-jluSzV-gh9Qz6zZHfN71r89sQ"
+      },
+      {
+        "num": 9,
+        "filename": "Doraemon_S22E09.mkv",
+        "url": "https://video-downloads.googleusercontent.com/ADGPM2nRf7weu7SzNdr5MuLsNMZilKFStSc_Bwp4S3WwBDSdp6Pf-GzLmtN1WLG9IwPVYKzXvj2_z6Oyu8h9nBbwqwGrU4jZB-44oZPZbu2HFYfg2Qz7-RntTwgVZgcLjrrO1QfJiMqPzGJWbep-sxh8r37FQ65UfIpbN1cVzsfO8pF-jAVkqB0wvU_E5sgDtNQ0gpTY3w0UYM2LGDxt19Urmn4i_aJ9dFDoARqpHrtG4T6Ijwmc9_aw4n5a_J9o_EP-3W0_BevkaZWGvd1DmQSFVKRLusesaA"
+      },
+      {
+        "num": 10,
+        "filename": "Doraemon_S22E10.mkv",
+        "url": "https://video-downloads.googleusercontent.com/ADGPM2nBF00phY8MPBsqV-ZJ_4ere8sS6ngAuw5c6_DkEm6ntEoBjXjO1NjGprPctJFNFggqbLcy5MmJqcPdz-XfMxjCCxAExIQmuU95AcJGcTvQHqxaYuEX2HMYDjw1KdCHEzddD-AL5oZm7_s6NKZORDi-7MDkbfKvKNKyy-Uy_sB2L_SO1BzhiP0g7qmWoMSAS41r0t6-MYjOeHFwfglKQ-n0fxzPlqED1nmU6O6fsCMe59S7G8d56begl2pziuc09e_uFO-tQXqfZ9ywJyvQQpq-8L6qJw"
+      },
+      {
+        "num": 11,
+        "filename": "Doraemon_S22E11.mkv",
+        "url": "https://video-downloads.googleusercontent.com/ADGPM2n5iiYJqkgMRMnImleGWVuUcZrHG1PjHPbysTyEZEwNIuZ8dBcvVBUr75NokP9PelbxPos8CSHUHYW-e3v1XkLRGZyWYlN6ygRmerM3akkms-ENEOBD5zs2EILxM5SdBL8Y1QjW--BJ2N3B_huYokobIi988JXSwjXv96pulTjH_lXTzqcAqrDIAkMW9X9Me_rFHC5_bT-Nn2HNGwdqgn354BO1E58WdiAI_C64tICe3ixMA_O-m_QM4_eK5gcP44z82ymE2Kx-T9bTpGi5bf8OwylBCA"
+      },
+      {
+        "num": 12,
+        "filename": "Doraemon_S22E12.mkv",
+        "url": "https://video-downloads.googleusercontent.com/ADGPM2kLVUcE28EIuzvaWK4zZ65I2i3TfpaKNj-TvMRE0Omr4CbavvXXQnn3CBG22Q1ue-A93LAQ8rnhF9Dg_dxnCzCqb7loCW3CIKuawqZWBxpKuoe_jFk84n0yOKraNxjbdRFOJGV2pQ651_BmouAPDwueAJCuivKehR6hC27SBUHx-BSY3Dyw_E61PDj1zgdHlmrIc8ROjRZ2n9WdG2VPuFZ2J5Hu_TC23zFcHa7kOSYK2Txi16vM6d3OiIzF9cT4C2I6iVXwTPg61XUIuIRDRwxOBOfFmA"
+      },
+      {
+        "num": 13,
+        "filename": "Doraemon_S22E13.mkv",
+        "url": "https://video-downloads.googleusercontent.com/ADGPM2lV-JRwI7MV7EZPdxpxzwx8WyPRfTF7VTYeIyTdrc8ZZvLaMAtA4Tl4PtsbzzuoIUMIwy7QIc3w81z4sTBqtKJ9hx-eFYV9jqsgmPL73WH0FL8t8uebaVH4OdinBuRqEzY4bCqfS4KJ1BYptdBAFJ_q_H_7ee4115dJQK6SIToE-Dvm_pUcVJiS9rDCiTR6Gxvp1y9tChHZcX_eMYDpzqt-QVQLMNZP7xJaVCkUwib-oNkW4YzhjjIn1AhCjd2pXEtktssx5HOB-tZSMbQ8itJHMus39A"
+      },
+      {
+        "num": 14,
+        "filename": "Doraemon_S22E14.mkv",
+        "url": "https://video-downloads.googleusercontent.com/ADGPM2kP3WgOYjC8Er6htAmPqQVAy1eHa2oE5E7tFj3rbs-UlgUBS-by73UCSLqfrSKjKuTXgF5zYauUIiD8pZS5KVbDnUq1DuYTTXJ4ExFGiOI26biAVIPP2rPwPWvDLh7Lf51vyaVgPio45V7hORMnjwWGzHmQzgvIP_xlH2Gkp5uPvL-kahsxGIhTRy74AbbXLdGCAr5ikmzJsh8RlT1WD5yR6PsBbB_WcBBGpc5x0X7ykT5OoQ9t31FG_AzgGVfoMdafq0luYrmMj-em-kohLLfCtPw5Fg"
+      },
+      {
+        "num": 15,
+        "filename": "Doraemon_S22E15.mkv",
+        "url": "https://video-downloads.googleusercontent.com/ADGPM2lWM9ryiwQPA6bpavag1fC0ro_2Co_V1DX7fPOmFv5HfZ2mivpwKJ28jC92zrF2EaFa6D94EcZ5p-6ZB6oC_t3qOFIJeW53q5NUtvKZn4F61ArgPUXYb3WDcXWnf8HVf8PQLOgCOoICjUK7d4sRvhFqFHHjIfKbNExAZN2HFSo-iiFvHvfziFcdbkSDcYSrDV3UbKwD8wu5dwG9cicnzYNUgyrV90GbKeRXRL1bNQJ6nzoPSKhHpyrCEuq5jcp-FyDT_d-r4iVSuY3Y7dy9o8oNI7te3riIfVrT7y_3-QOC_rGl6-NSYD7aoFBye4YQTuqU1mW3zKMxbhVP0jdYB3JOt0ynrP5ff9_HTNKkdhzSIhsiWbLXwVDHWpZii9z3ew-sxOsWFF_r7sc5Y48BPQI_RT4qb3HPCw31dHsb0t1rnnWyM-dSQceA2a7Pyt3Y4MRWZQKbpVXtOtSAYLlqPeHiChd7pkVwqmUliZg_sg0aSinLThsRUTIJonX7HWr5ZnV9JT9ojODYUJLi1_L6h1Ram2DtJHYOsmTVorrFjzsl3Xprv-aZBginB0tYrPDpF6yprWFw63AVbsL3BT6F_pDUrUv0rpnA2cKb3IPH45-xlnVuZaer1eVE9A-mdFEwcGqxqDbr_6mb4JCFmuL1oNVKm4ovLOZv5OQ3KmjFMGTCSK3NUsAfuLO50EWB7nLLbLP9lpKHT60NM2wNa-3OvfFTCskhMod76bQRrHO9-Wa4Q18kuWizlvS_cPmyAg3m7Rot3pWpsu2EjoI2d4uv_ft_9dEKEvO3vpM1ocLVuY5d6lYHbuDfCByhqFTRib98c_WzhhD6E12REvYuHIHJtV0MA-gRSXEEcY069S9dUAR0iO8ND9ASuhj1c8M0HXaE8bnfAeLiAOMGFVgP2vqtVIBWkZ11RgkO99ib_6rTUtVomF9ImdGgJ8-Rf89qY28IUrKWd1gYQ44aNHmTFlvqcVeBOaBSxyTXA01P5Tek_zudqaow35a5Xfwt4MNXNPPR9w_mp2m9R0QmhE1FPv9Tz4Q1TzegJGK72v0rvvdxoKRgKmsXNXTqvpOnnHjnHSIEgJwT4ODhiSCkn2QEYi6Aj1yqcstMb4hycdYSHAjFdSlbhFXUhPvDMRF0OkaqyMoWi2PqsEBi6ZdRmrZbX4oWTKmm9Mo9lw"
+      }
+    ],
+    "theatrical_movies_1080p": [
+      {
+        "num": 1,
+        "filename": "01. Doraemon - Nobita's Dinosaur (1980) 1080p AMZN WEB-DL [Japanese DDP 2.0 + Hindi 2.0] - ZR0.mp4",
+        "has_hindi": true,
+        "size_gb": 6.63,
+        "url": "https://archive.org/download/doraemon-movie-01-40-1980-2020-1080p-amzn-web-dl-japanese-ddp-hindi-zr0/01.%20Doraemon%20-%20Nobita%27s%20Dinosaur%20%281980%29%201080p%20AMZN%20WEB-DL%20%5BJapanese%20DDP%202.0%20%2B%20Hindi%202.0%5D%20-%20ZR0.mp4"
+      },
+      {
+        "num": 4,
+        "filename": "04. Doraemon - Nobita and the Castle of the Undersea Devil (1983) 1080p AMZN WEB-DL [Japanese DDP 2.0 + Hindi 2.0] - ZR0.mp4",
+        "has_hindi": true,
+        "size_gb": 6.32,
+        "url": "https://archive.org/download/doraemon-movie-01-40-1980-2020-1080p-amzn-web-dl-japanese-ddp-hindi-zr0/04.%20Doraemon%20-%20Nobita%20and%20the%20Castle%20of%20the%20Undersea%20Devil%20%281983%29%201080p%20AMZN%20WEB-DL%20%5BJapanese%20DDP%202.0%20%2B%20Hindi%202.0%5D%20-%20ZR0.mp4"
+      },
+      {
+        "num": 6,
+        "filename": "06. Doraemon - Nobita's Little Star Wars (1985) 1080p AMZN WEB-DL [Japanese DDP 2.0 + Hindi 2.0] - ZR0.mp4",
+        "has_hindi": true,
+        "size_gb": 6.49,
+        "url": "https://archive.org/download/doraemon-movie-01-40-1980-2020-1080p-amzn-web-dl-japanese-ddp-hindi-zr0/06.%20Doraemon%20-%20Nobita%27s%20Little%20Star%20Wars%20%281985%29%201080p%20AMZN%20WEB-DL%20%5BJapanese%20DDP%202.0%20%2B%20Hindi%202.0%5D%20-%20ZR0.mp4"
+      },
+      {
+        "num": 8,
+        "filename": "08. Doraemon - Nobita and the Knights on Dinosaurs (1987) 1080p AMZN WEB-DL [Japanese DDP 2.0 + Hindi 2.0] - ZR0.mp4",
+        "has_hindi": true,
+        "size_gb": 6.3,
+        "url": "https://archive.org/download/doraemon-movie-01-40-1980-2020-1080p-amzn-web-dl-japanese-ddp-hindi-zr0/08.%20Doraemon%20-%20Nobita%20and%20the%20Knights%20on%20Dinosaurs%20%281987%29%201080p%20AMZN%20WEB-DL%20%5BJapanese%20DDP%202.0%20%2B%20Hindi%202.0%5D%20-%20ZR0.mp4"
+      },
+      {
+        "num": 9,
+        "filename": "09. Doraemon - Nobita's Parallel Journey to the West (1988) 1080p AMZN WEB-DL [Japanese DDP 2.0 + Hindi 2.0] - ZR0.mp4",
+        "has_hindi": true,
+        "size_gb": 6.33,
+        "url": "https://archive.org/download/doraemon-movie-01-40-1980-2020-1080p-amzn-web-dl-japanese-ddp-hindi-zr0/09.%20Doraemon%20-%20Nobita%27s%20Parallel%20Journey%20to%20the%20West%20%281988%29%201080p%20AMZN%20WEB-DL%20%5BJapanese%20DDP%202.0%20%2B%20Hindi%202.0%5D%20-%20ZR0.mp4"
+      },
+      {
+        "num": 10,
+        "filename": "10. Doraemon - Nobita and the Birth of Japan (1989) 1080p AMZN WEB-DL [Japanese DDP 2.0 + Hindi 2.0] - ZR0.mp4",
+        "has_hindi": true,
+        "size_gb": 7.02,
+        "url": "https://archive.org/download/doraemon-movie-01-40-1980-2020-1080p-amzn-web-dl-japanese-ddp-hindi-zr0/10.%20Doraemon%20-%20Nobita%20and%20the%20Birth%20of%20Japan%20%281989%29%201080p%20AMZN%20WEB-DL%20%5BJapanese%20DDP%202.0%20%2B%20Hindi%202.0%5D%20-%20ZR0.mp4"
+      },
+      {
+        "num": 11,
+        "filename": "11. Doraemon - Nobita and the Animal Planet (1990) 1080p AMZN WEB-DL [Japanese DDP 2.0 + Hindi 2.0] - ZR0.mp4",
+        "has_hindi": true,
+        "size_gb": 6.68,
+        "url": "https://archive.org/download/doraemon-movie-01-40-1980-2020-1080p-amzn-web-dl-japanese-ddp-hindi-zr0/11.%20Doraemon%20-%20Nobita%20and%20the%20Animal%20Planet%20%281990%29%201080p%20AMZN%20WEB-DL%20%5BJapanese%20DDP%202.0%20%2B%20Hindi%202.0%5D%20-%20ZR0.mp4"
+      },
+      {
+        "num": 12,
+        "filename": "12. Doraemon - Nobita's Dorabian Nights (1991) 1080p AMZN WEB-DL [Japanese DDP 2.0 + Hindi 2.0] - ZR0.mp4",
+        "has_hindi": true,
+        "size_gb": 6.69,
+        "url": "https://archive.org/download/doraemon-movie-01-40-1980-2020-1080p-amzn-web-dl-japanese-ddp-hindi-zr0/12.%20Doraemon%20-%20Nobita%27s%20Dorabian%20Nights%20%281991%29%201080p%20AMZN%20WEB-DL%20%5BJapanese%20DDP%202.0%20%2B%20Hindi%202.0%5D%20-%20ZR0.mp4"
+      },
+      {
+        "num": 13,
+        "filename": "13. Doraemon - Nobita and the Kingdom of Clouds (1992) 1080p AMZN WEB-DL [Japanese DDP 2.0 + Hindi 2.0] - ZR0.mp4",
+        "has_hindi": true,
+        "size_gb": 6.8,
+        "url": "https://archive.org/download/doraemon-movie-01-40-1980-2020-1080p-amzn-web-dl-japanese-ddp-hindi-zr0/13.%20Doraemon%20-%20Nobita%20and%20the%20Kingdom%20of%20Clouds%20%281992%29%201080p%20AMZN%20WEB-DL%20%5BJapanese%20DDP%202.0%20%2B%20Hindi%202.0%5D%20-%20ZR0.mp4"
+      },
+      {
+        "num": 14,
+        "filename": "14. Doraemon - Nobita and the Tin Labyrinth (1993) 1080p AMZN WEB-DL [Japanese DDP 2.0 + Hindi 2.0] - ZR0.mp4",
+        "has_hindi": true,
+        "size_gb": 6.89,
+        "url": "https://archive.org/download/doraemon-movie-01-40-1980-2020-1080p-amzn-web-dl-japanese-ddp-hindi-zr0/14.%20Doraemon%20-%20Nobita%20and%20the%20Tin%20Labyrinth%20%281993%29%201080p%20AMZN%20WEB-DL%20%5BJapanese%20DDP%202.0%20%2B%20Hindi%202.0%5D%20-%20ZR0.mp4"
+      },
+      {
+        "num": 15,
+        "filename": "15. Doraemon - Nobita's Three Visionary Swordsmen (1994) 1080p AMZN WEB-DL [Japanese DDP 2.0 + Hindi 2.0] - ZR0.mp4",
+        "has_hindi": true,
+        "size_gb": 7.0,
+        "url": "https://archive.org/download/doraemon-movie-01-40-1980-2020-1080p-amzn-web-dl-japanese-ddp-hindi-zr0/15.%20Doraemon%20-%20Nobita%27s%20Three%20Visionary%20Swordsmen%20%281994%29%201080p%20AMZN%20WEB-DL%20%5BJapanese%20DDP%202.0%20%2B%20Hindi%202.0%5D%20-%20ZR0.mp4"
+      },
+      {
+        "num": 16,
+        "filename": "16. Doraemon - Nobita's Diary on the Creation of the World (1995) 1080p AMZN WEB-DL [Japanese DDP 2.0 + Hindi 2.0] - ZR0.mp4",
+        "has_hindi": true,
+        "size_gb": 6.81,
+        "url": "https://archive.org/download/doraemon-movie-01-40-1980-2020-1080p-amzn-web-dl-japanese-ddp-hindi-zr0/16.%20Doraemon%20-%20Nobita%27s%20Diary%20on%20the%20Creation%20of%20the%20World%20%281995%29%201080p%20AMZN%20WEB-DL%20%5BJapanese%20DDP%202.0%20%2B%20Hindi%202.0%5D%20-%20ZR0.mp4"
+      },
+      {
+        "num": 17,
+        "filename": "17. Doraemon - Nobita and the Galaxy Super-Express (1996) 1080p AMZN WEB-DL [Japanese DDP 2.0 + Hindi 2.0] - ZR0.mp4",
+        "has_hindi": true,
+        "size_gb": 6.58,
+        "url": "https://archive.org/download/doraemon-movie-01-40-1980-2020-1080p-amzn-web-dl-japanese-ddp-hindi-zr0/17.%20Doraemon%20-%20Nobita%20and%20the%20Galaxy%20Super-Express%20%281996%29%201080p%20AMZN%20WEB-DL%20%5BJapanese%20DDP%202.0%20%2B%20Hindi%202.0%5D%20-%20ZR0.mp4"
+      },
+      {
+        "num": 18,
+        "filename": "18. Doraemon - Nobita and the Spiral City (1997) 1080p AMZN WEB-DL [Japanese DDP 2.0 + Hindi 2.0] - ZR0.mp4",
+        "has_hindi": true,
+        "size_gb": 6.9,
+        "url": "https://archive.org/download/doraemon-movie-01-40-1980-2020-1080p-amzn-web-dl-japanese-ddp-hindi-zr0/18.%20Doraemon%20-%20Nobita%20and%20the%20Spiral%20City%20%281997%29%201080p%20AMZN%20WEB-DL%20%5BJapanese%20DDP%202.0%20%2B%20Hindi%202.0%5D%20-%20ZR0.mp4"
+      },
+      {
+        "num": 19,
+        "filename": "19. Doraemon - Nobita's Great Adventure in the South Seas (1998) 1080p AMZN WEB-DL [Japanese DDP 2.0 + Hindi 2.0] - ZR0.mp4",
+        "has_hindi": true,
+        "size_gb": 6.23,
+        "url": "https://archive.org/download/doraemon-movie-01-40-1980-2020-1080p-amzn-web-dl-japanese-ddp-hindi-zr0/19.%20Doraemon%20-%20Nobita%27s%20Great%20Adventure%20in%20the%20South%20Seas%20%281998%29%201080p%20AMZN%20WEB-DL%20%5BJapanese%20DDP%202.0%20%2B%20Hindi%202.0%5D%20-%20ZR0.mp4"
+      },
+      {
+        "num": 20,
+        "filename": "20. Doraemon - Nobita Drifts in the Universe (1999) 1080p AMZN WEB-DL [Japanese DDP 5.1 + Hindi 2.0] - ZR0.mp4",
+        "has_hindi": true,
+        "size_gb": 6.74,
+        "url": "https://archive.org/download/doraemon-movie-01-40-1980-2020-1080p-amzn-web-dl-japanese-ddp-hindi-zr0/20.%20Doraemon%20-%20Nobita%20Drifts%20in%20the%20Universe%20%281999%29%201080p%20AMZN%20WEB-DL%20%5BJapanese%20DDP%205.1%20%2B%20Hindi%202.0%5D%20-%20ZR0.mp4"
+      },
+      {
+        "num": 21,
+        "filename": "21. Doraemon - Nobita and the Legend of the Sun King (2000) 1080p AMZN WEB-DL [Japanese DDP 5.1 + Hindi 2.0] - ZR0.mp4",
+        "has_hindi": true,
+        "size_gb": 6.6,
+        "url": "https://archive.org/download/doraemon-movie-01-40-1980-2020-1080p-amzn-web-dl-japanese-ddp-hindi-zr0/21.%20Doraemon%20-%20Nobita%20and%20the%20Legend%20of%20the%20Sun%20King%20%282000%29%201080p%20AMZN%20WEB-DL%20%5BJapanese%20DDP%205.1%20%2B%20Hindi%202.0%5D%20-%20ZR0.mp4"
+      },
+      {
+        "num": 22,
+        "filename": "22. Doraemon - Nobita and the Winged Braves (2001) 1080p AMZN WEB-DL [Japanese DDP 5.1 + Hindi 2.0] - ZR0.mp4",
+        "has_hindi": true,
+        "size_gb": 6.49,
+        "url": "https://archive.org/download/doraemon-movie-01-40-1980-2020-1080p-amzn-web-dl-japanese-ddp-hindi-zr0/22.%20Doraemon%20-%20Nobita%20and%20the%20Winged%20Braves%20%282001%29%201080p%20AMZN%20WEB-DL%20%5BJapanese%20DDP%205.1%20%2B%20Hindi%202.0%5D%20-%20ZR0.mp4"
+      },
+      {
+        "num": 23,
+        "filename": "23. Doraemon - Nobita in the Robot Kingdom (2002) 1080p AMZN WEB-DL [Japanese DDP 5.1 + Hindi 2.0] - ZR0.mp4",
+        "has_hindi": true,
+        "size_gb": 5.64,
+        "url": "https://archive.org/download/doraemon-movie-01-40-1980-2020-1080p-amzn-web-dl-japanese-ddp-hindi-zr0/23.%20Doraemon%20-%20Nobita%20in%20the%20Robot%20Kingdom%20%282002%29%201080p%20AMZN%20WEB-DL%20%5BJapanese%20DDP%205.1%20%2B%20Hindi%202.0%5D%20-%20ZR0.mp4"
+      },
+      {
+        "num": 24,
+        "filename": "24. Doraemon - Nobita and the Windmasters (2003) 1080p AMZN WEB-DL [Japanese DDP 5.1 + Hindi 2.0] - ZR0.mp4",
+        "has_hindi": true,
+        "size_gb": 5.14,
+        "url": "https://archive.org/download/doraemon-movie-01-40-1980-2020-1080p-amzn-web-dl-japanese-ddp-hindi-zr0/24.%20Doraemon%20-%20Nobita%20and%20the%20Windmasters%20%282003%29%201080p%20AMZN%20WEB-DL%20%5BJapanese%20DDP%205.1%20%2B%20Hindi%202.0%5D%20-%20ZR0.mp4"
+      },
+      {
+        "num": 25,
+        "filename": "25. Doraemon - Nobita in the Wan-Nyan Spacetime Odyssey (2004) 1080p AMZN WEB-DL [Japanese DDP 5.1 + Hindi 2.0] - ZR0.mp4",
+        "has_hindi": true,
+        "size_gb": 5.28,
+        "url": "https://archive.org/download/doraemon-movie-01-40-1980-2020-1080p-amzn-web-dl-japanese-ddp-hindi-zr0/25.%20Doraemon%20-%20Nobita%20in%20the%20Wan-Nyan%20Spacetime%20Odyssey%20%282004%29%201080p%20AMZN%20WEB-DL%20%5BJapanese%20DDP%205.1%20%2B%20Hindi%202.0%5D%20-%20ZR0.mp4"
+      },
+      {
+        "num": 27,
+        "filename": "27. Doraemon - Nobita's New Great Adventure into the Underworld (2007) 1080p AMZN WEB-DL [Japanese DDP 2.0 + Hindi 2.0] - ZR0.mp4",
+        "has_hindi": true,
+        "size_gb": 4.37,
+        "url": "https://archive.org/download/doraemon-movie-01-40-1980-2020-1080p-amzn-web-dl-japanese-ddp-hindi-zr0/27.%20Doraemon%20-%20Nobita%27s%20New%20Great%20Adventure%20into%20the%20Underworld%20%282007%29%201080p%20AMZN%20WEB-DL%20%5BJapanese%20DDP%202.0%20%2B%20Hindi%202.0%5D%20-%20ZR0.mp4"
+      },
+      {
+        "num": 28,
+        "filename": "28. Doraemon - Nobita and the Green Giant Legend (2008) 1080p AMZN WEB-DL [Japanese DDP 2.0 + Hindi 2.0] - ZR0.mp4",
+        "has_hindi": true,
+        "size_gb": 3.87,
+        "url": "https://archive.org/download/doraemon-movie-01-40-1980-2020-1080p-amzn-web-dl-japanese-ddp-hindi-zr0/28.%20Doraemon%20-%20Nobita%20and%20the%20Green%20Giant%20Legend%20%282008%29%201080p%20AMZN%20WEB-DL%20%5BJapanese%20DDP%202.0%20%2B%20Hindi%202.0%5D%20-%20ZR0.mp4"
+      },
+      {
+        "num": 29,
+        "filename": "29. Doraemon - Nobita's Spaceblazer (2009) 1080p AMZN WEB-DL [Japanese DDP 5.1 + Hindi 2.0] - ZR0.mp4",
+        "has_hindi": true,
+        "size_gb": 3.86,
+        "url": "https://archive.org/download/doraemon-movie-01-40-1980-2020-1080p-amzn-web-dl-japanese-ddp-hindi-zr0/29.%20Doraemon%20-%20Nobita%27s%20Spaceblazer%20%282009%29%201080p%20AMZN%20WEB-DL%20%5BJapanese%20DDP%205.1%20%2B%20Hindi%202.0%5D%20-%20ZR0.mp4"
+      },
+      {
+        "num": 30,
+        "filename": "30. Doraemon - The Great Battle of the Mermaid King (2010) 1080p AMZN WEB-DL [Japanese DDP 5.1 + Hindi 2.0] - ZR0.mp4",
+        "has_hindi": true,
+        "size_gb": 4.14,
+        "url": "https://archive.org/download/doraemon-movie-01-40-1980-2020-1080p-amzn-web-dl-japanese-ddp-hindi-zr0/30.%20Doraemon%20-%20The%20Great%20Battle%20of%20the%20Mermaid%20King%20%282010%29%201080p%20AMZN%20WEB-DL%20%5BJapanese%20DDP%205.1%20%2B%20Hindi%202.0%5D%20-%20ZR0.mp4"
+      },
+      {
+        "num": 31,
+        "filename": "31. Doraemon - Nobita and the New Steel Troops (2011) 1080p AMZN WEB-DL [Japanese DDP 5.1 + Hindi 2.0] - ZR0.mp4",
+        "has_hindi": true,
+        "size_gb": 4.09,
+        "url": "https://archive.org/download/doraemon-movie-01-40-1980-2020-1080p-amzn-web-dl-japanese-ddp-hindi-zr0/31.%20Doraemon%20-%20Nobita%20and%20the%20New%20Steel%20Troops%20%282011%29%201080p%20AMZN%20WEB-DL%20%5BJapanese%20DDP%205.1%20%2B%20Hindi%202.0%5D%20-%20ZR0.mp4"
+      },
+      {
+        "num": 32,
+        "filename": "32. Doraemon - Nobita and the Island of Miracles (2012) 1080p AMZN WEB-DL [Japanese DDP 5.1 + Hindi 2.0] - ZR0.mp4",
+        "has_hindi": true,
+        "size_gb": 4.65,
+        "url": "https://archive.org/download/doraemon-movie-01-40-1980-2020-1080p-amzn-web-dl-japanese-ddp-hindi-zr0/32.%20Doraemon%20-%20Nobita%20and%20the%20Island%20of%20Miracles%20%282012%29%201080p%20AMZN%20WEB-DL%20%5BJapanese%20DDP%205.1%20%2B%20Hindi%202.0%5D%20-%20ZR0.mp4"
+      },
+      {
+        "num": 33,
+        "filename": "33. Doraemon - Nobita's Secret Gadget Museum (2013) 1080p AMZN WEB-DL [Japanese DDP 5.1 + Hindi 2.0] - ZR0.mp4",
+        "has_hindi": true,
+        "size_gb": 3.92,
+        "url": "https://archive.org/download/doraemon-movie-01-40-1980-2020-1080p-amzn-web-dl-japanese-ddp-hindi-zr0/33.%20Doraemon%20-%20Nobita%27s%20Secret%20Gadget%20Museum%20%282013%29%201080p%20AMZN%20WEB-DL%20%5BJapanese%20DDP%205.1%20%2B%20Hindi%202.0%5D%20-%20ZR0.mp4"
+      },
+      {
+        "num": 34,
+        "filename": "34. Doraemon - New Nobita's Great Demon Peko and the Exploration Party of Five (2014) 1080p AMZN WEB-DL [Japanese DDP 5.1 + Hindi 2.0] - ZR0.mp4",
+        "has_hindi": true,
+        "size_gb": 4.34,
+        "url": "https://archive.org/download/doraemon-movie-01-40-1980-2020-1080p-amzn-web-dl-japanese-ddp-hindi-zr0/34.%20Doraemon%20-%20New%20Nobita%27s%20Great%20Demon%20Peko%20and%20the%20Exploration%20Party%20of%20Five%20%282014%29%201080p%20AMZN%20WEB-DL%20%5BJapanese%20DDP%205.1%20%2B%20Hindi%202.0%5D%20-%20ZR0.mp4"
+      },
+      {
+        "num": 35,
+        "filename": "35. Doraemon - Nobita's Space Heroes (2015) 1080p AMZN WEB-DL [Japanese DDP 5.1 + Hindi 2.0] - ZR0.mp4",
+        "has_hindi": true,
+        "size_gb": 3.76,
+        "url": "https://archive.org/download/doraemon-movie-01-40-1980-2020-1080p-amzn-web-dl-japanese-ddp-hindi-zr0/35.%20Doraemon%20-%20Nobita%27s%20Space%20Heroes%20%282015%29%201080p%20AMZN%20WEB-DL%20%5BJapanese%20DDP%205.1%20%2B%20Hindi%202.0%5D%20-%20ZR0.mp4"
+      },
+      {
+        "num": 37,
+        "filename": "37. Doraemon - Nobita's Great Adventure in Antarctica Kachi Kochi (2017) 1080p AMZN WEB-DL [Japanese DDP 5.1 + Hindi 2.0] - ZR0.mp4",
+        "has_hindi": true,
+        "size_gb": 5.36,
+        "url": "https://archive.org/download/doraemon-movie-01-40-1980-2020-1080p-amzn-web-dl-japanese-ddp-hindi-zr0/37.%20Doraemon%20-%20Nobita%27s%20Great%20Adventure%20in%20Antarctica%20Kachi%20Kochi%20%282017%29%201080p%20AMZN%20WEB-DL%20%5BJapanese%20DDP%205.1%20%2B%20Hindi%202.0%5D%20-%20ZR0.mp4"
+      },
+      {
+        "num": 38,
+        "filename": "38. Doraemon - Nobita's Treasure Island (2018) 1080p AMZN WEB-DL [Japanese DDP 5.1 + Hindi 2.0] - ZR0.mp4",
+        "has_hindi": true,
+        "size_gb": 5.04,
+        "url": "https://archive.org/download/doraemon-movie-01-40-1980-2020-1080p-amzn-web-dl-japanese-ddp-hindi-zr0/38.%20Doraemon%20-%20Nobita%27s%20Treasure%20Island%20%282018%29%201080p%20AMZN%20WEB-DL%20%5BJapanese%20DDP%205.1%20%2B%20Hindi%202.0%5D%20-%20ZR0.mp4"
+      },
+      {
+        "num": 39,
+        "filename": "39. Doraemon - Nobita's Chronicle of the Moon Exploration (2019) 1080p AMZN WEB-DL [Japanese DDP 5.1 + Hindi 2.0] - ZR0.mp4",
+        "has_hindi": true,
+        "size_gb": 5.54,
+        "url": "https://archive.org/download/doraemon-movie-01-40-1980-2020-1080p-amzn-web-dl-japanese-ddp-hindi-zr0/39.%20Doraemon%20-%20Nobita%27s%20Chronicle%20of%20the%20Moon%20Exploration%20%282019%29%201080p%20AMZN%20WEB-DL%20%5BJapanese%20DDP%205.1%20%2B%20Hindi%202.0%5D%20-%20ZR0.mp4"
+      },
+      {
+        "num": 40,
+        "filename": "40. Doraemon - Nobita's New Dinosaur (2020) 1080p AMZN WEB-DL [Japanese DDP 5.1 + Hindi 2.0] - ZR0.mp4",
+        "has_hindi": true,
+        "size_gb": 4.56,
+        "url": "https://archive.org/download/doraemon-movie-01-40-1980-2020-1080p-amzn-web-dl-japanese-ddp-hindi-zr0/40.%20Doraemon%20-%20Nobita%27s%20New%20Dinosaur%20%282020%29%201080p%20AMZN%20WEB-DL%20%5BJapanese%20DDP%205.1%20%2B%20Hindi%202.0%5D%20-%20ZR0.mp4"
+      }
+    ]
+  },
+  "pokemon": {
+    "seasons": [
+      {
+        "season": "Season 01",
+        "filename": "Pokemon_Season_01.zip",
+        "filesize": "",
+        "source": "GoFile",
+        "url": "https://gofile.io/d/n01PL1"
+      },
+      {
+        "season": "Season 02",
+        "filename": "Pokemon S2 [RareToonsIndia].zip",
+        "filesize": "6.86 GB",
+        "source": "PixelDrain (Direct Fast)",
+        "url": "https://pixeldrain.com/api/file/EXkuXvsf"
+      },
+      {
+        "season": "Season 03",
+        "filename": "Pokemon_Season_03.zip",
+        "filesize": "",
+        "source": "GoFile",
+        "url": "https://gofile.io/d/qL38yv"
+      },
+      {
+        "season": "Season 03",
+        "filename": "Pokemon S3 [RareToonsIndia].zip",
+        "filesize": "6.9 GB",
+        "source": "PixelDrain (Direct Fast)",
+        "url": "https://pixeldrain.com/api/file/UeceXRJB"
+      },
+      {
+        "season": "Season 04",
+        "filename": "Pokemon S4 [RareToonsIndia].zip",
+        "filesize": "8.7 GB",
+        "source": "PixelDrain (Direct Fast)",
+        "url": "https://pixeldrain.com/api/file/644DyfpD"
+      },
+      {
+        "season": "Season 05",
+        "filename": "Pokemon S5 [RareToonsIndia] .zip",
+        "filesize": "10.85 GB",
+        "source": "Cloudflare R2 (Direct Fast)",
+        "url": "https://b4d59c62522ca804dbeb6ad6c6715e3c.r2.cloudflarestorage.com/hub/37e2f6fb32935a4954dbfa37c1af7b2a?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a5a6b933fd680a505c98b4169e368b79%2F20261017%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261017T155735Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Pokemon%20S5%20%5BRareToonsIndia%5D%20.zip%22&X-Amz-Signature=678291ae96273fa294d2f8bb04eb5abd8199f10d4cd5066b973516dc48430117"
+      },
+      {
+        "season": "Season 06",
+        "filename": "Pokemon S6 [RareToonsIndia].zip",
+        "filesize": "6.83 GB",
+        "source": "PixelDrain (Direct Fast)",
+        "url": "https://pixeldrain.com/api/file/P1CqwM4i"
+      },
+      {
+        "season": "Season 07",
+        "filename": "Pokemon S7 [RareToonsIndia].zip",
+        "filesize": "8.86 GB",
+        "source": "PixelDrain (Direct Fast)",
+        "url": "https://pixeldrain.com/api/file/1NEtxV9H"
+      },
+      {
+        "season": "Season 08",
+        "filename": "Pokemon S8 [RareToonsIndia].zip",
+        "filesize": "8.92 GB",
+        "source": "PixelDrain (Direct Fast)",
+        "url": "https://pixeldrain.com/api/file/UyU6dxqX"
+      },
+      {
+        "season": "Season 09",
+        "filename": "Pokemon S9 [RareToonsIndia].zip",
+        "filesize": "7.63 GB",
+        "source": "PixelDrain (Direct Fast)",
+        "url": "https://pixeldrain.com/api/file/gqJZwoYj"
+      },
+      {
+        "season": "Season 10",
+        "filename": "Pokemon_Season_10.zip",
+        "filesize": "",
+        "source": "GoFile",
+        "url": "https://gofile.io/d/dr5Tl4"
+      },
+      {
+        "season": "Season 11",
+        "filename": "Pokemon S11 [RareToonsIndia].zip",
+        "filesize": "9.52 GB",
+        "source": "Cloudflare R2 (Direct Fast)",
+        "url": "https://b4d59c62522ca804dbeb6ad6c6715e3c.r2.cloudflarestorage.com/hub/1eabb22dd4b4cc597d469666d4151675?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a5a6b933fd680a505c98b4169e368b79%2F20261017%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261017T155738Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Pokemon%20S11%20%5BRareToonsIndia%5D.zip%22&X-Amz-Signature=d4f68cb0b83b710e48cb991e914adf0278a9c3470c4998a38096567f7276bd67"
+      },
+      {
+        "season": "Season 12",
+        "filename": "Pokemon S12 [RareToonsIndia].zip",
+        "filesize": "8.23 GB",
+        "source": "PixelDrain (Direct Fast)",
+        "url": "https://pixeldrain.com/api/file/fRh3HQDi"
+      },
+      {
+        "season": "Season 13",
+        "filename": "Pokemon S13 XD [RareToonsIndia].zip",
+        "filesize": "5.44 GB",
+        "source": "PixelDrain (Direct Fast)",
+        "url": "https://pixeldrain.com/api/file/ihavxqoS"
+      },
+      {
+        "season": "Season 13",
+        "filename": "Pokemon S13 CN [RareToonsIndia].zip",
+        "filesize": "5.08 GB",
+        "source": "PixelDrain (Direct Fast)",
+        "url": "https://pixeldrain.com/api/file/53R2HSCo"
+      },
+      {
+        "season": "Season 14",
+        "filename": "Pokemon S14 CN [RareToonsIndia].zip",
+        "filesize": "7.66 GB",
+        "source": "PixelDrain (Direct Fast)",
+        "url": "https://pixeldrain.com/api/file/gfWf7NwN"
+      },
+      {
+        "season": "Season 15",
+        "filename": "Pokemon S15 [RareToonsIndia].zip",
+        "filesize": "8.03 GB",
+        "source": "PixelDrain (Direct Fast)",
+        "url": "https://pixeldrain.com/api/file/UieJceAD"
+      },
+      {
+        "season": "Season 16",
+        "filename": "Pokemon S16 [RareToonsIndia].zip",
+        "filesize": "8.9 GB",
+        "source": "PixelDrain (Direct Fast)",
+        "url": "https://pixeldrain.com/api/file/fKD4dFzx"
+      },
+      {
+        "season": "Season 17",
+        "filename": "Pokemon S17 ZIP [RareToonsIndia].zip",
+        "filesize": "8.13 GB",
+        "source": "PixelDrain (Direct Fast)",
+        "url": "https://pixeldrain.com/api/file/YHMNLFiP"
+      },
+      {
+        "season": "Season 17",
+        "filename": "Pokemon_Season_17.zip",
+        "filesize": "",
+        "source": "MEGA",
+        "url": "https://mega.nz/#!9nQjURaT!Z0RI7FvwfoKc1pgSb2cYTmoyDWl5dpD1EGiiOpL8HnA"
+      },
+      {
+        "season": "Season 18",
+        "filename": "Pokemon S18 [RareToonsIndia].zip",
+        "filesize": "7.36 GB",
+        "source": "PixelDrain (Direct Fast)",
+        "url": "https://pixeldrain.com/api/file/UdGRYqWK"
+      },
+      {
+        "season": "Season 19",
+        "filename": "Pokemon S19 [RareToonsIndia].zip",
+        "filesize": "8.36 GB",
+        "source": "PixelDrain (Direct Fast)",
+        "url": "https://pixeldrain.com/api/file/gPjgZ677"
+      },
+      {
+        "season": "Season 20",
+        "filename": "Pokemon_Season_20.zip",
+        "filesize": "",
+        "source": "GoFile",
+        "url": "https://gofile.io/d/iqFXDb"
+      },
+      {
+        "season": "Season 21",
+        "filename": "Pokemon S21 [RareToonsIndia].zip",
+        "filesize": "8.09 GB",
+        "source": "PixelDrain (Direct Fast)",
+        "url": "https://pixeldrain.com/api/file/ecgNjE5D"
+      },
+      {
+        "season": "Season 22",
+        "filename": "Pokemon S22 [RareToonsIndia].zip",
+        "filesize": "9.1 GB",
+        "source": "PixelDrain (Direct Fast)",
+        "url": "https://pixeldrain.com/api/file/V68c2fvr"
+      },
+      {
+        "season": "Season 23",
+        "filename": "Pokemon S23 [RareToonsIndia].zip",
+        "filesize": "7.94 GB",
+        "source": "PixelDrain (Direct Fast)",
+        "url": "https://pixeldrain.com/api/file/L3Vd8Tz3"
+      },
+      {
+        "season": "Season 24",
+        "filename": "Pokemon S24 [RareToonsIndia].zip",
+        "filesize": "6.94 GB",
+        "source": "PixelDrain (Direct Fast)",
+        "url": "https://pixeldrain.com/api/file/crUv9viZ"
+      },
+      {
+        "season": "Season 26",
+        "filename": "Pokemon Horizons S01 [RareToonsIndia].zip",
+        "filesize": "7.76 GB",
+        "source": "PixelDrain (Direct Fast)",
+        "url": "https://pixeldrain.com/api/file/ShFcGbGY"
+      },
+      {
+        "season": "Season 27",
+        "filename": "Pokemon Horizons S02 [RareToonsIndia].zip",
+        "filesize": "7.54 GB",
+        "source": "Cloudflare R2 (Direct Fast)",
+        "url": "https://8330eb239b8516a8e389893f23dcdc32.r2.cloudflarestorage.com/hub/b80207eadb52c679a4e835d3975215af?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0d96666b83063f3509c1a15116e8d406%2F20261017%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261017T155448Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Pokemon%20Horizons%20S02%20%5BRareToonsIndia%5D.zip%22&X-Amz-Signature=ac50535f1de6f569a1656f02c5fc34c7591a58e1906efa69665c4190496a8157"
+      }
+    ]
+  },
+  "shinchan": {
+    "archive_collection": {
+      "identifier": "shinchan-episode-40-anime-world-india",
+      "total_episodes": 620,
+      "size_gb": 37.9,
+      "seasons_included": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        12,
+        13,
+        14,
+        15
+      ],
+      "season_breakdown": {
+        "Season 01": 51,
+        "Season 02": 52,
+        "Season 03": 51,
+        "Season 04": 52,
+        "Season 05": 43,
+        "Season 06": 52,
+        "Season 07": 45,
+        "Season 08": 47,
+        "Season 09": 19,
+        "Season 12": 53,
+        "Season 13": 52,
+        "Season 14": 51,
+        "Season 15": 52
+      }
+    },
+    "recent_tv_seasons": {
+      "Season 10": {
+        "episodes": 60,
+        "source": "RareAnimes"
+      },
+      "Season 16": {
+        "episodes": 52,
+        "source": "RareAnimes"
+      },
+      "Season 17": {
+        "episodes": 63,
+        "source": "RareAnimes"
+      },
+      "Season 18": {
+        "episodes": 10,
+        "source": "RareAnimes"
+      },
+      "Season 19": {
+        "episodes": 12,
+        "source": "RareAnimes (Present)"
+      }
+    }
+  }
+}
