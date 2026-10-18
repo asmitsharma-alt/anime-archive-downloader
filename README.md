@@ -22,17 +22,43 @@ A high-performance **Agent Skill** and standalone CLI toolkit designed for autom
 
 ## 📦 How to Install This Skill in AI Coding Assistants
 
-This repository is built following the official Agent Skill specification (`SKILL.md` + frontmatter). Installing it allows your AI agent (Antigravity 2.0, Codex, Claude Code, Gemini CLI, or OpenCode) to automatically invoke and execute these tools whenever you mention anime downloading.
+## 📦 1-Command Installation (Recommended)
 
-### Option 1: Global Install (Recommended)
+You can install this skill directly into **all supported AI coding assistants** (Antigravity 2.0, Codex, Claude Code, Cursor, Gemini CLI) using the official Agent Skills CLI:
 
-Run the command corresponding to your AI assistant:
+```bash
+npx skills add asmitsharma-alt/anime-archive-downloader -g -y
+```
+
+### Install to a Specific Agent:
+- **For Claude Code**:
+  ```bash
+  npx skills add asmitsharma-alt/anime-archive-downloader -g -a claude-code
+  ```
+- **For Codex / Antigravity**:
+  ```bash
+  npx skills add asmitsharma-alt/anime-archive-downloader -g -a codex
+  ```
+- **For Cursor**:
+  ```bash
+  npx skills add asmitsharma-alt/anime-archive-downloader -g -a cursor
+  ```
+
+### To Update Installed Skill Anytime:
+```bash
+npx skills update anime-archive-downloader
+```
+
+---
+
+### Alternative: Manual Git Clone Install
+
+If you prefer installing via `git clone`:
 
 #### For Antigravity 2.0 / Codex:
 ```bash
 git clone https://github.com/asmitsharma-alt/anime-archive-downloader.git ~/.agents/skills/anime-archive-downloader
 ```
-*(On Windows: `git clone https://github.com/asmitsharma-alt/anime-archive-downloader.git C:\Users\<YourUser>\.agents\skills\anime-archive-downloader`)*
 
 #### For Claude Code:
 ```bash
@@ -49,9 +75,7 @@ git clone https://github.com/asmitsharma-alt/anime-archive-downloader.git ~/.gem
 git clone https://github.com/asmitsharma-alt/anime-archive-downloader.git ~/.config/opencode/skills/anime-archive-downloader
 ```
 
-### Option 2: Project-Specific / Local Install
-
-Inside any existing repository or workspace:
+#### Project-Specific / Workspace Install:
 ```bash
 mkdir -p .agents/skills
 git clone https://github.com/asmitsharma-alt/anime-archive-downloader.git .agents/skills/anime-archive-downloader
