@@ -137,6 +137,11 @@ Copy and paste these commands directly into any standard [Google Colab](https://
 !curl -sL https://paste.rs/jpnIU > run_shinchan.py && python3 run_shinchan.py 1-5
 ```
 
+### 3b. Generate Individual Google Drive Links for Shinchan Episodes
+```python
+!curl -sL https://paste.rs/bPkDz | python3
+```
+
 ### 4. Pokemon Hindi Series (Seasons 01 to 27)
 ```python
 !curl -sL https://paste.rs/KTCuL | python3
