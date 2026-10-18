@@ -157,6 +157,11 @@ Copy and paste these commands directly into any standard [Google Colab](https://
 !curl -sL https://paste.rs/VKehi | python3
 ```
 
+### 6. Generate Individual Google Drive Links for Oggy & The Cockroaches (Videos Only)
+```python
+!curl -sL https://paste.rs/UHhOQ | python3
+```
+
 ---
 
 ## 💻 Local Command-Line (CLI) Usage

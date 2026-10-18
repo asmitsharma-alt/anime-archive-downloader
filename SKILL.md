@@ -86,6 +86,11 @@ To download without consuming local bandwidth or hard drive space, run these com
 !curl -sL https://paste.rs/VKehi | python3
 ```
 
+### 6. Generate Individual Google Drive Links for Oggy & The Cockroaches (Videos Only)
+```python
+!curl -sL https://paste.rs/UHhOQ | python3
+```
+
 ---
 
 ## Utility Scripts
