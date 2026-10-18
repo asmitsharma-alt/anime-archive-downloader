@@ -76,6 +76,11 @@ To download without consuming local bandwidth or hard drive space, run these com
 !curl -sL https://paste.rs/KTCuL | python3
 ```
 
+### 4b. Generate Individual Google Drive Links for Pokemon (Videos Only)
+```python
+!curl -sL https://paste.rs/yR7wK | python3
+```
+
 ### 5. Generate Individual Google Drive Links for Chhota Bheem Archive
 ```python
 !curl -sL https://paste.rs/VKehi | python3
