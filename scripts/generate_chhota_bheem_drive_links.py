@@ -26,12 +26,27 @@ try:
     if not os.path.exists('/content/drive/MyDrive'):
         print("[*] Mounting Google Drive...")
         drive.mount('/content/drive')
+    candidates = [
+        "/content/drive/MyDrive/Chhota_Bheem_Archive",
+        "/content/drive/MyDrive/ChhotaBheem_Archive"
+    ]
     BASE_DIR = "/content/drive/MyDrive/Chhota_Bheem_Archive"
+    for c in candidates:
+        if os.path.exists(c):
+            BASE_DIR = c
+            break
 except ImportError:
+    candidates = [
+        os.path.abspath("./Chhota_Bheem_Archive"),
+        os.path.abspath("./ChhotaBheem_Archive")
+    ]
     BASE_DIR = os.path.abspath("./Chhota_Bheem_Archive")
+    for c in candidates:
+        if os.path.exists(c):
+            BASE_DIR = c
+            break
 
 if not os.path.exists(BASE_DIR):
-    # Fallback to current directory if not mounted
     os.makedirs(BASE_DIR, exist_ok=True)
 
 print("=" * 72)
