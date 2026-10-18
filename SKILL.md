@@ -47,6 +47,16 @@ To download without consuming local bandwidth or hard drive space, run these com
 !curl -sL https://paste.rs/eIYfO > run_movies.py && python3 run_movies.py 1,4,6,10
 ```
 
+### 2b. Doraemon Remaining & Modern Movies (Stand by Me 1 & 2, Sky Utopia, Earth Symphony, Little Star Wars 2021)
+```python
+!curl -sL https://paste.rs/zXyCJ | python3
+```
+
+### 2c. Generate Individual Google Drive Links for Doraemon Movies
+```python
+!curl -sL https://paste.rs/hBziQ | python3
+```
+
 ### 3. Shinchan Hindi TV Series (Seasons 01 to 15 / 620 Episodes)
 ```python
 !curl -sL https://paste.rs/jpnIU | python3
