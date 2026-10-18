@@ -76,6 +76,11 @@ To download without consuming local bandwidth or hard drive space, run these com
 !curl -sL https://paste.rs/KTCuL | python3
 ```
 
+### 5. Generate Individual Google Drive Links for Chhota Bheem Archive
+```python
+!curl -sL https://paste.rs/4Cs0V | python3
+```
+
 ---
 
 ## Utility Scripts
