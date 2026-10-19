@@ -71,6 +71,20 @@ To download without consuming local bandwidth or hard drive space, run these com
 !curl -sL https://paste.rs/bPkDz | python3
 ```
 
+### 3c. Shinchan Theatrical Movies & Specials (15 Movies & Specials in Hindi - 16x Turbo Speed)
+```python
+!curl -sL https://paste.rs/pvG7D | python3
+```
+*To download specific movies (e.g., Movie 4, 8, 13, 29, 31, 33):*
+```python
+!curl -sL https://paste.rs/pvG7D > run_shinchan_movies.py && python3 run_shinchan_movies.py 4,8,13,29,31,33
+```
+
+### 3d. Generate Individual Google Drive Links for Shinchan Movies
+```python
+!curl -sL https://paste.rs/b9xFD | python3
+```
+
 ### 4. Pokemon Hindi Series (Seasons 01 to 27)
 ```python
 !curl -sL https://paste.rs/KTCuL | python3
